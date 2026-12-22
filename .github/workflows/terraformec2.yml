@@ -23,7 +23,7 @@ jobs:
       run: |
         terraform_version: "1.17.2"
     - name: create infra
-        run: |
+      run: |
           cd MYAWSINFRA221226
           pwd
           ls -l
