@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: checkout
-      uses: uses: actions/checkout@v7
+      uses: actions/checkout@v7
     - name: OS CMD
       run: |
         ls -l
