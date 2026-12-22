@@ -28,7 +28,6 @@ jobs:
 
       - name: Create infra
         run: |
-          cd MYAWSINFRA221226
           pwd
           ls -l
           terraform init
