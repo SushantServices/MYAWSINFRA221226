@@ -1,0 +1,31 @@
+name: w-f2
+on: workflow_dispatch
+permissions:
+  contents: read
+  packages: write
+
+env:
+  AWS_ACCESS_KEY_ID: ${{vars.DEV_AWS_ACCESS_KEY}}
+  AWS_SECRET_ACCESS_KEY: ${{secrets.DEV_AWS_SECRETS_KEY}}
+  AWS_REGION: 'ap-south-1'
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: checkout
+      uses: uses: actions/checkout@v7
+    - name: OS CMD
+      run: |
+        ls -l
+    - name: terraform steup
+      uses: hashicorp/setup-terraform@v4
+      run: |
+        terraform_version: "1.17.2"
+    - name: create infra
+        run: |
+          cd MYAWSINFRA221226
+          pwd
+          ls -l
+          terraform init
+          terraform apply -auto-approve
