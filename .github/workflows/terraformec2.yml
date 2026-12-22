@@ -27,8 +27,8 @@ jobs:
           terraform_version: "1.9.8"
 
       - name: Create infra
-        working-directory: MYAWSINFRA221226
         run: |
+          cd MYAWSINFRA221226
           pwd
           ls -l
           terraform init
